@@ -1,0 +1,22 @@
+LA1B NOTES — My development environment
+Name / class: NG JIA SHEN / DIT2D
+
+1. Software and its purpose
+VS Code                 : Acts as the coding software for our websites, contains everything needed to make a good website.
+Live Server (extension) : Helps us see how our website looks during coding process, allows us to check if the website is all good or needs improvement
+Browser + DevTools      : Renders the image, and lets us see the rendered image and the code behind it.
+XAMPP (Apache)          : It is a local web server that runs sites and PHP on localhost
+Bootstrap CSS + JS      : 
+Bootstrap Icons         :
+
+2. Live Server vs Apache (XAMPP)
+Live Server address     : http://127.0.0.1:5500/index.html
+Apache address          : http://localhost/dfk20013/LA1B/
+masa.php on Apache      : http://localhost:3000/masa.php
+masa.php on Live Server : http://localhost:3000/masa.php
+
+3. CDN vs local copy
+CDN bootstrap.min.css blocked, my page looked : It had no design elements at all, it only left the basic text and lines.
+Local css/bootstrap.min.css, my page looked   : It looked the same as the normal page, there were no differences between the local host and live server.
+One good point of a CDN                       : No need to download anything, you just need to paste in 2 links.
+One good point of a local copy                : Able to be worked on offline because all the files are local.
