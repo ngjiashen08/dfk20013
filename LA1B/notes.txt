@@ -6,8 +6,8 @@ VS Code                 : Acts as the coding software for our websites, contains
 Live Server (extension) : Helps us see how our website looks during coding process, allows us to check if the website is all good or needs improvement
 Browser + DevTools      : Renders the image, and lets us see the rendered image and the code behind it.
 XAMPP (Apache)          : It is a local web server that runs sites and PHP on localhost
-Bootstrap CSS + JS      : 
-Bootstrap Icons         :
+Bootstrap CSS + JS      : Allows us to make designs for the website that we are coding.
+Bootstrap Icons         : Allows us to add icons directly into the website.
 
 2. Live Server vs Apache (XAMPP)
 Live Server address     : http://127.0.0.1:5500/index.html
