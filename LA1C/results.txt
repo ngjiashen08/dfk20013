@@ -1,0 +1,25 @@
+LA1C RESULTS — Plain HTML vs Bootstrap
+Name / class: NG JIA SHEN / DIT2D
+.
+Part     | What changed with Bootstrap                                 | Classes that did it
+Buttons  | Added borders and became more structured                    | btn btn-primary, btn btn-outline-secondary, btn btn-success, mt-4, my-5
+Card     | Centered the text and put them in a card                    | card shadow-sm, card-img-top, card-body, card-title, card-text, btn btn-primary, my-5
+Table    | Created a more neat & orderly table                         | mt-4, table-responsive, table table-striped table-hover, my-5
+Grid     | Gave each section a card and a small logo                   | mt-4, row g-3, col-12 col-md-6 col-lg-3, h-100 p-3 border rounded-3 bg-body-tertiary, bi bi-tools fs-2 text-primary, mt-2, mb-0, bi bi-diagram-3 fs-2 text-success, bi bi-patch-check fs-2 text-warning, bi bi-building fs-2 text-danger, my-5
+Navbar   | Every link was ordered into a sliding card                  | mt-4, navbar navbar-expand-lg bg-primary rounded, container-fluid, navbar-brand, bi bi-cpu-fill, navbar-toggler, navbar-toggler-icon, collapse navbar-collapse, navbar-nav, nav-item, nav-link, nav-link active
+Alert    | Became more structured and disappears when closed           | mt-4, alert alert-warning alert-dismissible fade show, bi bi-megaphone, btn-close, my-5
+Modal    | Turned into a button where if you press it a pop-up appears | mt-4, btn btn-primary, bi bi-info-circle, modal fade, modal-dialog modal-dialog-centered, modal-content, modal-header, modal-title fs-5, btn-close, modal-body, modal-footer, btn btn-secondary
+
+At phone width (375 px):
+- Plain blocks     : Unable to change, blocks only have text that wrap around the screen
+- Bootstrap blocks : Able to change with screen size change, blocks can change from 1 row of 4 blocks to 4 rows of 1 block
+
+Parts that needed Bootstrap JavaScript (bootstrap.bundle.min.js):
+- All the items on the website that could be interacted with needed the Bootstrap JavaScript
+  (Buttons, Card link/button, Navbar, Alert, Modal)
+
+Which classes made the biggest difference, and why?
+- class btn, this is because most interactivity relies on the user being able to click buttons/links. Without them, the website becomes less interesting to be on.
+
+One situation where Bootstrap might not be the best choice:
+- When you want to make visual designs that are outside of Bootstrap's styles.
